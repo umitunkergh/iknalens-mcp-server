@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.umitunkergh/iknalens-mcp-server",
+  "title": "IknaLens MCP Server",
+  "description": "B2B sales objection decoding, 5W1H structural mapping, and 20+ industry playbooks powered by Değer Odaklı Satış® and MAGNET Modeli®.",
+  "websiteUrl": "https://iknalens.umitunker.com/?lang=en",
+  "repository": {
+    "url": "https://github.com/umitunkergh/iknalens-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@umitunker/iknalens-mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
