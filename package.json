@@ -6,7 +6,7 @@
   "type": "module",
   "main": "./src/index.js",
   "bin": {
-    "iknalens-mcp-server": "./src/index.js"
+    "iknalens-mcp-server": "src/index.js"
   },
   "scripts": {
     "start": "node src/index.js",
@@ -28,7 +28,7 @@
   "homepage": "https://iknalens.umitunker.com/?lang=en",
   "repository": {
     "type": "git",
-    "url": "https://github.com/umitunkergh/iknalens-mcp-server.git"
+    "url": "git+https://github.com/umitunkergh/iknalens-mcp-server.git"
   },
   "bugs": {
     "url": "https://github.com/umitunkergh/iknalens-mcp-server/issues"
