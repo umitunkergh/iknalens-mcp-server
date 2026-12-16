@@ -15,16 +15,13 @@ Zero API keys required. Runs locally over `stdio` for Claude Desktop, Cursor, VS
 
 ## Quick Start
 
-### 1. Run with Node.js (local clone)
+### 1. Run with `npx` (recommended)
 
 ```bash
-git clone https://github.com/umitunkergh/iknalens-mcp-server.git
-cd iknalens-mcp-server
-npm install
-npm start
+npx -y iknalens-mcp-server
 ```
 
-### 2. Claude Desktop / Cursor / Antigravity Config
+### 2. Claude Desktop / Cursor / Antigravity Config (`npx`)
 
 Add to your `mcpServers` JSON configuration:
 
@@ -32,11 +29,20 @@ Add to your `mcpServers` JSON configuration:
 {
   "mcpServers": {
     "iknalens": {
-      "command": "node",
-      "args": ["/absolute/path/to/iknalens-mcp-server/src/index.js"]
+      "command": "npx",
+      "args": ["-y", "iknalens-mcp-server"]
     }
   }
 }
+```
+
+### 3. Run from local clone
+
+```bash
+git clone https://github.com/umitunkergh/iknalens-mcp-server.git
+cd iknalens-mcp-server
+npm install
+npm start
 ```
 
 ### 3. Docker
