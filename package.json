@@ -1,7 +1,7 @@
 {
   "name": "iknalens-mcp-server",
   "mcpName": "io.github.umitunkergh/iknalens-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for B2B sales objection decoding, 5W1H structural mapping, and 20+ industry playbooks powered by IknaLens, Değer Odaklı Satış® and MAGNET Modeli®.",
   "type": "module",
   "main": "./src/index.js",

@@ -31,7 +31,7 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/umitunkergh/iknalens-mcp-server:1.0.0
+            ghcr.io/umitunkergh/iknalens-mcp-server:1.0.1
             ghcr.io/umitunkergh/iknalens-mcp-server:latest
 
       - name: Install mcp-publisher
